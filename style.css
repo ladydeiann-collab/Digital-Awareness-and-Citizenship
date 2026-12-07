@@ -161,6 +161,12 @@ section > h2 {
     padding: 10px;
 }
 
+.info-card h3{
+    font-size: 22px;
+    color: #0065a3;
+    margin-bottom: 10px;
+}
+
 .info-card:hover {
     transform: translateY(-8px);
 }
